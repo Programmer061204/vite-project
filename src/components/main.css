@@ -1,0 +1,108 @@
+/*explore box css */
+
+
+.exploreBox {
+
+    
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  font-family: 'Poppins', sans-serif;
+  max-width: 950px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.exploreBox:hover {
+  
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.exploreBox p {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.exploreBox button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: orange;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.exploreBox button:hover {
+  background: linear-gradient(135deg, #feb47b, #ff7e5f);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+
+/*login box  css*/
+.loginbox {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  padding: 35px 30px;
+  background: Orange;
+  border-radius: 15px;
+  gap: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  backdrop-filter: blur(10px);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+.loginbox:hover {
+  
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.loginbox label {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.loginbox input {
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.loginbox input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.loginbox input:focus {
+  background: rgba(255,255,255,0.25);
+  box-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+
+.loginbox button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  background: rgba(255,255,255,0.85);
+  color: #ff7e5f;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.loginbox button:hover {
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
